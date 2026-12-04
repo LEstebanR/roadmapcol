@@ -38,6 +38,8 @@ const posts = {
     coverImage: 'https://example.com/b.jpg',
     date: '2026-01-02',
     description: 'Description B',
+    metaDescription: 'Meta description B',
+    metaTitle: 'Meta title B',
     readingTime: '5 min read',
     slug: 'post-b',
     tags: ['guide'],
@@ -67,6 +69,18 @@ describe('generateMetadata', () => {
     expect(result.title).toBe('Post A')
     expect(result.description).toBe('Description A')
     expect(result.alternates?.canonical).toBe('/blog/post-a')
+  })
+
+  it('uses metaTitle and metaDescription when the post defines them', async () => {
+    const result = await generateMetadata({
+      params: Promise.resolve({ slug: 'post-b' }),
+    })
+    expect(result.title).toBe('Meta title B')
+    expect(result.description).toBe('Meta description B')
+    expect(result.openGraph).toMatchObject({
+      description: 'Meta description B',
+      title: 'Meta title B',
+    })
   })
 
   it('returns empty object for an unknown post', async () => {

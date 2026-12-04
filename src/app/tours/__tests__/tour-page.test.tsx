@@ -19,6 +19,19 @@ vi.mock('@/lib/data', () => ({
       price: 100,
       title: 'Test Tour',
     },
+    {
+      activities: [],
+      description: 'Long description',
+      duration: '15 hours',
+      highlights: ['Highlight'],
+      href: '/tours/seo-tour',
+      image: 'https://res.cloudinary.com/test/seo.jpg',
+      metaDescription: 'Short meta description',
+      metaTitle: 'Short Meta Title',
+      place: 'SEO Place',
+      price: 120,
+      title: 'SEO Tour',
+    },
   ],
 }))
 
@@ -68,6 +81,22 @@ describe('generateMetadata', () => {
     expect(result.openGraph?.images).toBeDefined()
   })
 
+  it('uses metaTitle and metaDescription when the tour defines them', async () => {
+    const result = await generateMetadata({
+      params: Promise.resolve({ name: 'seo-tour' }),
+    })
+    expect(result.title).toBe('Short Meta Title')
+    expect(result.description).toBe('Short meta description')
+    expect(result.openGraph).toMatchObject({
+      description: 'Short meta description',
+      title: 'Short Meta Title',
+    })
+    expect(result.twitter).toMatchObject({
+      description: 'Short meta description',
+      title: 'Short Meta Title',
+    })
+  })
+
   it('returns empty object for an unknown tour', async () => {
     const result = await generateMetadata({
       params: Promise.resolve({ name: 'unknown' }),
@@ -78,7 +107,10 @@ describe('generateMetadata', () => {
 
 describe('generateStaticParams', () => {
   it('returns a name param for every tour', () => {
-    expect(generateStaticParams()).toEqual([{ name: 'test-tour' }])
+    expect(generateStaticParams()).toEqual([
+      { name: 'test-tour' },
+      { name: 'seo-tour' },
+    ])
   })
 })
 

@@ -9,6 +9,8 @@ export interface BlogPostMeta {
   coverImage: string
   date: string
   description: string
+  metaDescription?: string
+  metaTitle?: string
   readingTime: string
   relatedTourHref?: string
   slug: string
@@ -30,6 +32,8 @@ function readPost(slug: string): BlogPost {
     coverImage: data.coverImage,
     date: data.date,
     description: data.description,
+    metaDescription: data.metaDescription,
+    metaTitle: data.metaTitle,
     readingTime: readingTime(content).text,
     relatedTourHref: data.relatedTourHref,
     slug,
