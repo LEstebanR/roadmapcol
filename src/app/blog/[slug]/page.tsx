@@ -25,15 +25,17 @@ export async function generateMetadata({
   const { slug } = await params
   const post = getPostBySlug(slug)
   if (!post) return {}
+  const description = post.metaDescription ?? post.description
+  const title = post.metaTitle ?? post.title
   return {
     alternates: { canonical: `/blog/${post.slug}` },
-    description: post.description,
-    title: post.title,
+    description,
+    title,
     ...socialMetadata({
       alt: post.title,
-      description: post.description,
+      description,
       imageUrl: post.coverImage,
-      title: post.title,
+      title,
       url: `https://roadmapcol.com/blog/${post.slug}`,
     }),
   }

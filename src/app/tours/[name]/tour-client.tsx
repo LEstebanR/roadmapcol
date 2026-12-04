@@ -31,6 +31,8 @@ export interface Tour {
     type: 'image' | 'video'
     url: string
   }>
+  metaDescription?: string
+  metaTitle?: string
   place: string
   price: number
   rating?: number

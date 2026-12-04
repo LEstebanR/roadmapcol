@@ -11,6 +11,9 @@ export const TOURS = [
   {
     place: 'La Ceja, Antioquia',
     title: 'El salto  - Canopy',
+    metaTitle: 'Salto del Buey Canopy & Waterfall',
+    metaDescription:
+      "Salto del Buey day trip from Medellín: hike the waterfall and fly Antioquia's highest canopy. Private transport included.",
     description:
       'The mountains of Antioquia hide paradises and adventures that you can not miss, visit with us one of the most beautiful and impressive waterfalls of our region, fly in the highest canopy of Antioquia and if you are a little more adventurous dare to conquer the mountain climbing to more than 70 meters high. ',
     image:
@@ -428,6 +431,9 @@ export const TOURS = [
   {
     place: 'Doradal / Hacienda Napoles',
     title: 'Hacienda Napoles',
+    metaTitle: 'Hacienda Napoles Day Trip from Medellín',
+    metaDescription:
+      'Hacienda Napoles day trip from Medellín with private transport and a guide. Theme park and Rio Claro available. From $120.',
     description:
       'Explore Hacienda Nápoles on a 15-hour private day trip from Medellín, with round-trip transport, a guide, and typical snacks. Choose add-ons including the theme park, Rio Claro hiking and rafting, or quad bike and buggy tours. From $120 USD per person; minimum group size: 3.',
     duration: '15 hours',

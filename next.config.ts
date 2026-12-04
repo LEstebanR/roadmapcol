@@ -58,9 +58,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  // The share image used to be generated at /opengraph-image (#72)
+  // The share image used to be generated at /opengraph-image (#72).
+  // www serves the same HTML as the apex; permanent is a 308 and Next
+  // forwards the query string when the destination has none.
   async redirects() {
     return [
+      {
+        destination: 'https://roadmapcol.com/:path*',
+        has: [{ type: 'host', value: 'www.roadmapcol.com' }],
+        permanent: true,
+        source: '/:path*',
+      },
       {
         destination: '/opengraph-image.png',
         permanent: true,

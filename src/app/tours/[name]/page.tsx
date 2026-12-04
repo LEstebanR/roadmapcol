@@ -27,15 +27,17 @@ export async function generateMetadata({
     | Tour
     | undefined
   if (!tour) return {}
+  const description = tour.metaDescription ?? tour.description
+  const title = tour.metaTitle ?? tour.title
   return {
     alternates: { canonical: tour.href },
-    description: tour.description,
-    title: tour.title,
+    description,
+    title,
     ...socialMetadata({
       alt: tour.title,
-      description: tour.description,
+      description,
       imageUrl: tour.image,
-      title: tour.title,
+      title,
       url: `https://roadmapcol.com${tour.href}`,
     }),
   }

@@ -1,6 +1,8 @@
 ---
 title: "Medellín vs Cartagena: Which Colombian City Should You Visit First?"
 description: "Medellín and Cartagena offer very different trips — mountains vs coast, day trips vs beach lounging. Here's how to decide which to visit first, or how to do both."
+metaTitle: "Cartagena vs Medellín: Which to Visit First"
+metaDescription: "Cartagena vs Medellín: Caribbean beaches and the Old City, or mild weather and mountain day trips. See which city to visit first."
 date: "2026-06-22"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/f_auto/v1771549983/roadmapcol/maviCartagena/a533a6c1-d9e1-44cb-917e-6c60f9a7ee5a_z3gftr.jpg"
 tags:
