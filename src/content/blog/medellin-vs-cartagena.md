@@ -14,7 +14,7 @@ Colombia's two most-visited cities couldn't be more different, and that's exactl
 
 ## Medellín, in short
 
-Medellín is a city of neighborhoods and day trips. El Poblado and Laureles offer a modern, walkable base with strong food and nightlife scenes, while the surrounding region — Guatapé, Jardín, Hacienda Nápoles, the Oriente — gives you a different landscape almost every day without needing to change hotels. The climate stays mild year-round, which makes it comfortable for hiking, paragliding, and other outdoor activities.
+Medellín is a city of neighborhoods and day trips. El Poblado and Laureles offer a modern, walkable base with strong food and nightlife scenes, while the surrounding region — Guatapé, Jardín, Hacienda Nápoles, the Oriente — gives you a different landscape almost every day without needing to change hotels. The climate stays mild year-round, which makes it comfortable for hiking, paragliding, and other outdoor activities. For a taste of that adventure side, take a look at our [Salto del Buey zipline and waterfall tour](/tours/salto-del-buey).
 
 **Medellín is the better fit if you want:** a home base with easy day trips into the mountains, cooler weather, and a mix of city and nature in the same trip.
 
