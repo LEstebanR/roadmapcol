@@ -110,7 +110,7 @@ describe('Tour detail page', () => {
   it('renders tour with no activities', () => {
     render(<TourClient tour={noActivitiesTour} />)
     expect(screen.getByText('No Activities Tour')).toBeInTheDocument()
-    expect(screen.queryByText('Available activities:')).not.toBeInTheDocument()
+    expect(screen.queryByText('Optional activities:')).not.toBeInTheDocument()
   })
 
   it('treats activity with no price as $0', () => {
