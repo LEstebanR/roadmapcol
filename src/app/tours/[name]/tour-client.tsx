@@ -9,6 +9,7 @@ import Link from 'next/link'
 import { ActivityToggleButton } from './activity-toggle-button'
 import { BookingSummary } from './booking-summary'
 import { TourBookingProvider } from './tour-booking-context'
+import { TourOverview } from './tour-overview'
 
 interface Activity {
   description: string
@@ -77,6 +78,7 @@ export default function TourClient({ tour }: { tour: Tour }) {
             </div>
             <h1 className="text-2xl font-bold">{tour.title}</h1>
             {tour.rating !== undefined && <StarRating rating={tour.rating} />}
+            <TourOverview basePrice={tour.price} tourTitle={tour.title} />
             <p className="text-muted-foreground">{tour.description}</p>
             <h3 className="text-xl font-bold">Highlights:</h3>
             <ul className="grid list-inside list-disc gap-2 md:grid-cols-2">
@@ -84,12 +86,25 @@ export default function TourClient({ tour }: { tour: Tour }) {
                 <li key={highlight}>{highlight}</li>
               ))}
             </ul>
+            {tour.activities.length > 0 && (
+              <>
+                <h3 className="text-xl font-bold">Optional, at extra cost:</h3>
+                <ul className="grid list-inside list-disc gap-2">
+                  {tour.activities.map(({ price, title }) => (
+                    <li key={title}>
+                      {title}
+                      {price !== undefined && ` (+$${price.toLocaleString()})`}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
           </CardContent>
         </Card>
 
         {tour.activities.length > 0 && (
           <h2 className="ml-4 self-start text-2xl font-bold">
-            Available activities:
+            Optional activities:
           </h2>
         )}
         <div className="flex w-full flex-col gap-4">
