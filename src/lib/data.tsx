@@ -10,12 +10,12 @@ export { TESTIMONIALS } from '@/lib/testimonials'
 export const TOURS = [
   {
     place: 'La Ceja, Antioquia',
-    title: 'El salto  - Canopy',
+    title: 'Salto del Buey Waterfall & Canopy Tour',
     metaTitle: 'Salto del Buey Canopy & Waterfall',
     metaDescription:
       "Salto del Buey day trip from Medellín: hike the waterfall and fly Antioquia's highest canopy. Private transport included.",
     description:
-      'The mountains of Antioquia hide paradises and adventures that you can not miss, visit with us one of the most beautiful and impressive waterfalls of our region, fly in the highest canopy of Antioquia and if you are a little more adventurous dare to conquer the mountain climbing to more than 70 meters high. ',
+      'Explore Salto del Buey in La Ceja, Antioquia, on an eight-hour day trip from Medellín. Hike to the waterfall, cross the canyon on a canopy zipline and enjoy the mountain scenery with a guide. Private round-trip transportation, entrance reservation and typical snacks are included. Want more adventure? Add an optional via ferrata climb, or relax with a mountain picnic or hanging hammock experience.',
     image:
       'https://res.cloudinary.com/lesteban/image/upload/v1771547745/roadmapcol/saltodelbuey/canopy__owsi02.jpg',
     images: [
