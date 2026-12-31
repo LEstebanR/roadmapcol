@@ -1,8 +1,9 @@
 import { Testimonials } from '@/components/testimonials'
 import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 
-vi.mock('@/lib/testimonials', () => ({
-  TESTIMONIALS: [
+const googleReviews = {
+  userRatingCount: 34,
+  reviews: [
     {
       author: 'Test Author',
       location: 'Test City',
@@ -16,44 +17,58 @@ vi.mock('@/lib/testimonials', () => ({
       rating: 4,
     },
   ],
-}))
+}
 
 describe('Testimonials', () => {
+  beforeEach(() => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => googleReviews,
+      })
+    )
+  })
   afterEach(() => {
     vi.unstubAllGlobals()
   })
 
-  it('renders the section heading', () => {
+  it('renders the section heading and link before the request resolves', () => {
+    vi.stubGlobal('fetch', vi.fn(() => new Promise(() => {})))
     render(<Testimonials />)
     expect(screen.getByText('What our travelers say')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Google Maps' })).toBeInTheDocument()
+    expect(screen.queryByText(/happy travelers/i)).not.toBeInTheDocument()
+    expect(document.querySelector('.animate-marquee')).not.toBeInTheDocument()
   })
 
-  it('renders the happy travelers counter', () => {
+  it('shows the fetched total as Google Maps reviews, not a traveler count', async () => {
     render(<Testimonials />)
-    expect(screen.getByText(/happy travelers/i)).toBeInTheDocument()
+    expect(screen.queryByText(/happy travelers/i)).not.toBeInTheDocument()
+    expect(await screen.findByText('34 Google Maps reviews')).toBeInTheDocument()
   })
 
-  it('renders all testimonial quotes', () => {
+  it('renders all fetched testimonial quotes', async () => {
     render(<Testimonials />)
-    expect(screen.getAllByText(/Great tour experience!/)[0]).toBeInTheDocument()
+    expect((await screen.findAllByText(/Great tour experience!/))[0]).toBeInTheDocument()
     expect(screen.getAllByText(/Amazing adventure!/)[0]).toBeInTheDocument()
   })
 
-  it('renders author names and locations', () => {
+  it('renders author names and locations', async () => {
     render(<Testimonials />)
-    expect(screen.getAllByText('Test Author')[0]).toBeInTheDocument()
+    expect((await screen.findAllByText('Test Author'))[0]).toBeInTheDocument()
     expect(screen.getAllByText('Test City')[0]).toBeInTheDocument()
   })
 
-  it('renders star ratings for each testimonial', () => {
+  it('renders star ratings for each testimonial', async () => {
     render(<Testimonials />)
-    expect(screen.getAllByLabelText('5 out of 5 stars')[0]).toBeInTheDocument()
+    expect((await screen.findAllByLabelText('5 out of 5 stars'))[0]).toBeInTheDocument()
     expect(screen.getAllByLabelText('4 out of 5 stars')[0]).toBeInTheDocument()
   })
 
-  it('duplicates the track for a seamless loop and hides the copy from assistive tech', () => {
+  it('duplicates the track for a seamless loop and hides the copy from assistive tech', async () => {
     render(<Testimonials />)
-    const quotes = screen.getAllByText(/Great tour experience!/)
+    const quotes = await screen.findAllByText(/Great tour experience!/)
     expect(quotes.length).toBe(2)
 
     const duplicateCard = quotes[1].closest('[aria-hidden]')
@@ -108,7 +123,7 @@ describe('Testimonials', () => {
     )
   })
 
-  it('keeps the fallback reviews when the Google request fails', async () => {
+  it('shows the Maps link without placeholder reviews when the Google request fails', async () => {
     const fetchMock = vi.fn().mockResolvedValue({ ok: false })
     vi.stubGlobal('fetch', fetchMock)
 
@@ -118,6 +133,10 @@ describe('Testimonials', () => {
       expect(fetchMock).toHaveBeenCalledWith('/api/google-reviews')
     )
     expect(screen.getByText('What our travelers say')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Google Maps' })).toBeInTheDocument()
+    expect(screen.queryByText(/happy travelers/i)).not.toBeInTheDocument()
+    expect(screen.queryByText(/Google Maps reviews/)).not.toBeInTheDocument()
+    expect(document.querySelector('.animate-marquee')).not.toBeInTheDocument()
   })
 
   it('ignores a rejected Google request', async () => {
@@ -130,5 +149,21 @@ describe('Testimonials', () => {
       expect(fetchMock).toHaveBeenCalledWith('/api/google-reviews')
     )
     expect(screen.getByText('What our travelers say')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Google Maps' })).toBeInTheDocument()
+    expect(screen.queryByText(/happy travelers/i)).not.toBeInTheDocument()
+    expect(document.querySelector('.animate-marquee')).not.toBeInTheDocument()
+  })
+
+  it('keeps an accurate review count when no review text is provided', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({ userRatingCount: 34, reviews: [] }),
+      })
+    )
+    render(<Testimonials />)
+    expect(await screen.findByText('34 Google Maps reviews')).toBeInTheDocument()
+    expect(document.querySelector('.animate-marquee')).not.toBeInTheDocument()
   })
 })
