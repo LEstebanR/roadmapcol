@@ -32,7 +32,9 @@ describe('high-impression SERP snippets', () => {
     expect(fullTitle(title).length).toBeLessThanOrEqual(60)
     expect(description.startsWith('Salto del Buey')).toBe(true)
     expect(description.length).toBeLessThanOrEqual(150)
-    expect(tour.title).toBe('El salto  - Canopy')
+    expect(tour.title).toBe('Salto del Buey Waterfall & Canopy Tour')
+    expect(tour.description).toContain('eight-hour day trip from Medellín')
+    expect(tour.price).toBe(120)
   })
 
   it('leads the city comparison with Cartagena vs Medellín', () => {
