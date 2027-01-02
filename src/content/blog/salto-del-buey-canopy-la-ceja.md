@@ -1,40 +1,42 @@
 ---
-title: "El Salto del Buey Canopy Tour: Zip-Lining Through Antioquia's Mountains"
-description: "A guide to El Salto del Buey in La Ceja, Antioquia — the canopy zip-line, the waterfall hike, and extra activities like via ferrata and hanging hammocks."
+title: "Salto del Buey from Medellín: Zipline, Waterfall Hike and Cost"
+description: "Plan an eight-hour Salto del Buey day trip from Medellín: private tour price, waterfall trail, canopy zipline, optional activities and activity restrictions."
 date: "2026-05-29"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/v1771547745/roadmapcol/saltodelbuey/canopy__owsi02.jpg"
 tags: ["salto del buey", "canopy tour", "la ceja antioquia", "adventure travel"]
 relatedTourHref: "/tours/salto-del-buey"
 ---
 
-Not far from Medellín, the mountains around La Ceja hide one of Antioquia's better adventure combinations: a genuine waterfall hike paired with what's often described as the highest canopy zip-line circuit in the region.
+Salto del Buey is a waterfall and canyon adventure in the mountains of Antioquia, between the municipalities of La Ceja and Abejorral. It combines a forest trail with a canopy zipline across the canyon. Road Map Col's private tour from Medellín is listed at US$120 per person and lasts eight hours, including transportation, the waterfall hike and canopy activity. Here's what to expect before you book.
 
-## What El Salto del Buey actually is
+## The waterfall hike and canopy zipline
 
-El Salto del Buey is a waterfall tucked into the mountains of La Ceja, reached by a short hike through forest trail. The waterfall itself is worth the trip on its own, but the area has grown into a broader adventure hub, anchored by a canopy zip-line course that runs high above the same canyon.
+**Waterfall hike.** The [reserve's trail information](https://www.saltodelbuey.com/senderismo/) describes a 1.6 km round trip that descends through native forest and includes steps. Allow around 90 minutes for the walk, which the reserve rates 2.5 out of 5 for difficulty. The waterfall is approximately 95 metres high. The published minimum age for this particular trail is four years.
 
-## The main activities
+**Canopy zipline.** The [reserve's zipline page](https://www.saltodelbuey.com/cable-vuelo-zipline/) describes two crossings, one in each direction, with a cable route about 1.35 km in total and views over the canyon. The operator lists a maximum participant weight of 99 kg (218 lb) and a minimum age of four, subject to its restrictions; minors ride with a reserve guide. Ask about eligibility before booking, especially for young children or anyone with a health or mobility concern. The time quoted for the activity is about 20 minutes, not the full day trip.
 
-**The canopy zip-line.** Multiple lines run across the Cañón del Buey at height, giving you a bird's-eye view of the canyon and waterfall below. It's suited to most fitness levels — you're clipped in and guided the whole way, so the main requirement is a willingness to step off a platform.
+## What does the private day trip cost?
 
-**The waterfall hike.** A moderate walk through the forest leads to the base (or a viewpoint, depending on the route) of El Salto del Buey itself — a solid stop even for travelers who skip the more adrenaline-heavy activities.
+The [Salto del Buey waterfall and canopy tour](/tours/salto-del-buey) is currently advertised for US$120 per person. The eight-hour itinerary includes private round-trip transport, a guide, entrance reservation, canopy flight, hiking, the waterfall visit and typical snacks.
 
-**Via ferrata for the more adventurous.** For those who want to go further, a guided via ferrata route lets you climb the rock face using fixed steel cables and anchors, no prior climbing experience required. You're harnessed throughout and guided by instructors.
+The tour page lists these optional activities at additional cost:
 
-**Hanging hammocks over the canyon**, for the opposite kind of experience — a genuinely relaxing way to take in one of the better sunset views in the area, suspended above the Cañón del Buey with nothing to do but enjoy it.
+- Via ferrata (guided climbing): US$30.
+- Hanging hammocks over the canyon: US$20.
+- Mountain picnic with wine and cheese: US$100.
 
-**A mountain picnic**, available either at the summit or in the hammocks, for travelers who want to build in a slower, more scenic stretch of the day — a cheese board and wine with a view, essentially.
+Extras are not part of the base price. Confirm which activities fit into your itinerary, availability, participant eligibility and the final price before booking. A lunch is not listed among the included items; ask about meal options. The reserve publishes prices for direct visits; those are not the price of Road Map Col's guided package with transport.
 
-## Who this trip is for
+## Who can do the activities?
 
-El Salto del Buey works for a wide range of travelers precisely because it isn't just one activity. Adventure-focused visitors can stack the zip-line, via ferrata, and a hike into one day; travelers who want something calmer can lean into the waterfall walk and the hammocks instead. It's also a solid option for groups with mixed interests, since everyone can choose their own level of intensity within the same trip.
+The canyon is a natural area with uneven terrain and adventure activities. The [reserve's published rules](https://www.saltodelbuey.com/politicas-y-reglamento/) prohibit children under four from the waterfall trail and adventure activities, restrict adventure activities during pregnancy, and allow activities to be suspended in severe weather. Swimming in the river is not permitted. Other restrictions may apply by activity and the operator makes the eligibility decision on site.
 
-## Planning your visit
+The [via ferrata](https://www.saltodelbuey.com/via-ferrata/) has specific height, weight and physical-condition requirements; the published height information is not consistent, so confirm the current limits with the reserve. Its [hanging hammocks](https://www.saltodelbuey.com/hamacas-colgantes/) list a minimum age of 14 and a maximum weight of 99 kg. Do not assume everyone in the group can join every activity.
 
-La Ceja is close enough to Medellín that this works comfortably as a half-day or full-day trip, depending on how many activities you add on. Private transportation is the easiest way to get there, since the site itself is outside town and not well served by public transit.
+## Planning your day from Medellín
 
-- Wear real shoes with grip — sandals won't work for the hike or the zip-line platforms.
-- Bring a light jacket; it's noticeably cooler and often more humid in the mountains than in Medellín.
-- If you're combining several activities (zip-line, via ferrata, hike), plan for closer to a full day rather than a half day.
+- Wear comfortable clothes and shoes with good grip for the steps and mountain trail.
+- Bring a light rain layer, water and sun protection; follow the guide's instructions about equipment and weather conditions.
+- Reserve an eight-hour day for the advertised private tour, including the round trip. Confirm pickup, return time and the order of activities with Road Map Col rather than assuming that every extra fits.
 
-Our [Salto del Buey tour](/tours/salto-del-buey) includes private round-trip transportation, guided access to the waterfall and canopy zip-line, with via ferrata, hanging hammocks, and the mountain picnic available as add-ons.
+Compare the itinerary with [other day trips from Medellín](/blog/best-day-trips-from-medellin), or [check availability for the Salto del Buey tour](/tours/salto-del-buey) to discuss what your group can comfortably do.
