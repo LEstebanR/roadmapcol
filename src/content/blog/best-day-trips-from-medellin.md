@@ -2,6 +2,7 @@
 title: "8 Best Day Trips and Excursions from Medellín: Time and Cost"
 description: "Compare Guatapé, Jardín, Salto del Buey and other excursions from Medellín by duration, tour price, included activities and what to book separately."
 date: "2026-07-04"
+updated: "2026-12-31"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/v1749944601/roadmapcol/oriente/oriente-4_kfqzde.jpg"
 tags:
   ["day trips from medellin", "antioquia excursions", "medellin travel guide"]

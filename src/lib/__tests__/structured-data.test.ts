@@ -153,6 +153,13 @@ describe('structured-data', () => {
       expect(schema.description).toBe('A great post')
       expect(schema.image).toBe('https://example.com/cover.jpg')
       expect(schema.datePublished).toBe('2026-01-15')
+      expect(schema).not.toHaveProperty('dateModified')
+    })
+
+    it('includes dateModified when the post was updated', () => {
+      const schema = blogPostingSchema({ ...post, updated: '2026-02-20' })
+      expect(schema.datePublished).toBe('2026-01-15')
+      expect(schema.dateModified).toBe('2026-02-20')
     })
 
     it('builds full url and mainEntityOfPage from slug', () => {

@@ -44,6 +44,7 @@ const posts = {
     slug: 'post-b',
     tags: ['guide'],
     title: 'Post B',
+    updated: '2026-02-20',
   },
 }
 
@@ -134,6 +135,26 @@ describe('BlogPostPage', () => {
       'sizes',
       '(max-width: 768px) 100vw, 768px'
     )
+  })
+
+  it('shows only the publication date when the post was not updated', async () => {
+    const element = await BlogPostPage({
+      params: Promise.resolve({ slug: 'post-a' }),
+    })
+    render(element)
+    expect(screen.getByText('January 1, 2026 · 3 min read')).toBeInTheDocument()
+  })
+
+  it('shows both dates when the post was updated', async () => {
+    const element = await BlogPostPage({
+      params: Promise.resolve({ slug: 'post-b' }),
+    })
+    render(element)
+    expect(
+      screen.getByText(
+        'January 2, 2026 · Updated February 20, 2026 · 5 min read'
+      )
+    ).toBeInTheDocument()
   })
 
   it('calls notFound for an unknown slug', async () => {

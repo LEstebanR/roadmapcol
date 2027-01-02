@@ -8,7 +8,22 @@ vi.mock('@/lib/data', () => ({
   ],
 }))
 
+vi.mock('@/lib/blog', () => ({
+  getAllPosts: () => [
+    { date: '2026-01-01', slug: 'post-a' },
+    { date: '2026-01-02', slug: 'post-b', updated: '2026-02-20' },
+  ],
+}))
+
 describe('sitemap', () => {
+  it('uses the update date of a post, or else its publication date', () => {
+    const lastModified = (slug: string) =>
+      sitemap().find((r) => r.url === `https://roadmapcol.com/blog/${slug}`)
+        ?.lastModified
+    expect(lastModified('post-a')).toBe('2026-01-01')
+    expect(lastModified('post-b')).toBe('2026-02-20')
+  })
+
   it('includes all static routes', () => {
     const urls = sitemap().map((r) => r.url)
     expect(urls).toContain('https://roadmapcol.com')

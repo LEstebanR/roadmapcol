@@ -48,5 +48,14 @@ describe('blog', () => {
         expect(post.tags.length).toBeGreaterThan(0)
       })
     })
+
+    it('only uses update dates later than the publication date', () => {
+      const updatedPosts = getAllPosts().filter((post) => post.updated)
+      expect(updatedPosts.length).toBeGreaterThan(0)
+      updatedPosts.forEach((post) => {
+        expect(post.updated).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+        expect(String(post.updated) > post.date).toBe(true)
+      })
+    })
   })
 })
