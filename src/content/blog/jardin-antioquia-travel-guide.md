@@ -2,6 +2,7 @@
 title: "Jardín Day Trip from Medellín: What to See, Time and Cost"
 description: "Plan a Jardín day trip from Medellín: travel time, the historic square, coffee farms, Cueva del Esplendor, private tour cost and when to stay overnight."
 date: "2026-05-12"
+updated: "2027-01-02"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/v1771549017/roadmapcol/jardin/jardin_a8u1ox.jpg"
 tags: ["jardin antioquia", "pueblos colombia", "coffee region", "day trips"]
 relatedTourHref: "/tours/jardin"

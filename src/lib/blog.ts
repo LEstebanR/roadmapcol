@@ -16,6 +16,7 @@ export interface BlogPostMeta {
   slug: string
   tags: string[]
   title: string
+  updated?: string
 }
 
 export interface BlogPost extends BlogPostMeta {
@@ -39,6 +40,7 @@ function readPost(slug: string): BlogPost {
     slug,
     tags: data.tags,
     title: data.title,
+    updated: data.updated,
   }
 }
 

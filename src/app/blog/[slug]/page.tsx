@@ -15,6 +15,15 @@ interface PageProps {
   params: Promise<{ slug: string }>
 }
 
+function formatDate(date: string) {
+  return new Date(date).toLocaleDateString('en-US', {
+    day: 'numeric',
+    month: 'long',
+    timeZone: 'UTC',
+    year: 'numeric',
+  })
+}
+
 export function generateStaticParams() {
   return getAllPostSlugs().map((slug) => ({ slug }))
 }
@@ -63,12 +72,9 @@ export default async function BlogPostPage({ params }: PageProps) {
       </div>
       <PostTitle>{post.title}</PostTitle>
       <p className="text-muted-foreground text-center text-sm">
-        {new Date(post.date).toLocaleDateString('en-US', {
-          day: 'numeric',
-          month: 'long',
-          year: 'numeric',
-        })}{' '}
-        · {post.readingTime}
+        {formatDate(post.date)}
+        {post.updated && ` · Updated ${formatDate(post.updated)}`} ·{' '}
+        {post.readingTime}
       </p>
       <div
         className="blog-content mx-auto w-full"

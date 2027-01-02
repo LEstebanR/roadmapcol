@@ -2,6 +2,7 @@
 title: "Is Medellín Safe for Tourists? Practical Travel Safety Tips"
 description: "Practical Medellín safety tips for visitors: transport, nightlife, day trips, emergency contacts and official travel advisories."
 date: "2026-06-06"
+updated: "2026-12-31"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/w_1920,q_auto,f_auto/v1748229430/roadmap/tourism_nsahmt.avif"
 tags: ["medellin safety", "colombia travel tips", "first time in medellin"]
 ---

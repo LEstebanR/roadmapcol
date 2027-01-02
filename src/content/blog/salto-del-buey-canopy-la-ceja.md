@@ -2,6 +2,7 @@
 title: "Salto del Buey from Medellín: Zipline, Waterfall Hike and Cost"
 description: "Plan an eight-hour Salto del Buey day trip from Medellín: private tour price, waterfall trail, canopy zipline, optional activities and activity restrictions."
 date: "2026-05-29"
+updated: "2027-01-02"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/v1771547745/roadmapcol/saltodelbuey/canopy__owsi02.jpg"
 tags: ["salto del buey", "canopy tour", "la ceja antioquia", "adventure travel"]
 relatedTourHref: "/tours/salto-del-buey"

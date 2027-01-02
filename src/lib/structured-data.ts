@@ -122,11 +122,13 @@ export function blogPostingSchema(post: {
   description: string
   slug: string
   title: string
+  updated?: string
 }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     author: { '@type': 'Organization', name: 'Road Map Col' },
+    ...(post.updated && { dateModified: post.updated }),
     datePublished: post.date,
     description: post.description,
     headline: post.title,

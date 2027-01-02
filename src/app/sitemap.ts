@@ -1,4 +1,4 @@
-import { getAllPostSlugs } from '@/lib/blog'
+import { getAllPosts } from '@/lib/blog'
 import { TOURS } from '@/lib/data'
 import { MetadataRoute } from 'next'
 
@@ -37,11 +37,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE_URL}${href}`,
   }))
 
-  const blogRoutes: MetadataRoute.Sitemap = getAllPostSlugs().map((slug) => ({
+  const blogRoutes: MetadataRoute.Sitemap = getAllPosts().map((post) => ({
     changeFrequency: 'monthly',
-    lastModified,
+    lastModified: post.updated ?? post.date,
     priority: 0.6,
-    url: `${BASE_URL}/blog/${slug}`,
+    url: `${BASE_URL}/blog/${post.slug}`,
   }))
 
   return [...staticRoutes, ...tourRoutes, ...blogRoutes]
