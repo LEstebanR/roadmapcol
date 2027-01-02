@@ -1,40 +1,46 @@
 ---
-title: "Jardín, Antioquia: A Complete Guide to Colombia's Prettiest Pueblo"
-description: "Everything to know before visiting Jardín, Antioquia — the coffee farms, Cueva del Esplendor waterfall, waterfalls hike, and how to get there from Medellín."
+title: "Jardín Day Trip from Medellín: What to See, Time and Cost"
+description: "Plan a Jardín day trip from Medellín: travel time, the historic square, coffee farms, Cueva del Esplendor, private tour cost and when to stay overnight."
 date: "2026-05-12"
 coverImage: "https://res.cloudinary.com/lesteban/image/upload/v1771549017/roadmapcol/jardin/jardin_a8u1ox.jpg"
 tags: ["jardin antioquia", "pueblos colombia", "coffee region", "day trips"]
 relatedTourHref: "/tours/jardin"
 ---
 
-Ask several Medellín locals for their favorite pueblo, and Jardín comes up more often than any other. Around 2.5 hours south of the city, it has the colorful architecture travelers expect from an Antioquian town, plus something a lot of the more famous pueblos don't: real coffee country right at its edges, and mountains that are genuinely worth hiking into.
+Jardín is a heritage town southwest of Medellín, surrounded by coffee farms and forested mountains. [Colombia's official tourism guide](https://colombia.travel/en/jardin-antioquia) places it about 130 km from Medellín, approximately three hours by road. That makes it a rewarding day trip, but allow for traffic and mountain-road conditions when planning your return.
 
-## What makes Jardín different
+## What to see in Jardín
 
-Jardín's main square is postcard material — cane chairs spilling out of cafés, a neo-gothic church, and buildings painted in the bright greens and blues typical of the region. But unlike some more touristy pueblos, Jardín still functions as a working agricultural town. Coffee is the backbone of the local economy, and that shapes everything from the food to the daily rhythm of the place.
+**Parque El Libertador.** Start in the main square, with its colorful façades, cafés and the stone church. Sit down for a cup of local coffee, walk the streets and take your time rather than rushing through a list of sights. The [official guide to the square](https://colombia.travel/en/jardin-antioquia/el-libertador-park) describes its gardens and role as the town's meeting place.
 
-## Things to do
+**Visit a coffee farm.** If coffee is your main interest, choose a working farm where you can learn how beans are grown and processed. Ask what's included in the visit, whether there is a tasting, and the time needed to get there.
 
-**Visit a working coffee farm.** Jardín's climate and altitude make it one of the better coffee-growing zones in Antioquia. A farm visit typically walks you through the full process, from the plant to the cup, with a tasting at the end.
+**Cueva del Esplendor.** A waterfall enters the cave through an opening above. Our optional excursion includes reserve access, a Willys jeep transfer, a hike described in our itinerary as around 40 minutes, and typical snacks. Allow extra time for the jeep ride and return. Confirm access and trail conditions before booking.
 
-**Hike to Cueva del Esplendor.** This is Jardín's signature natural attraction: a cave with a waterfall pouring through a hole in its roof. Getting there is a moderate, roughly 40-minute hike, usually combined with a short jeep ride (locals use old Willys jeeps as shared transport in and around town — riding one is part of the experience).
+**Seven Waterfalls hike.** This is an intensive full-day hiking option in the mountains, not a quick stop on a town tour. It is better planned as the focus of a separate excursion or during an overnight visit.
 
-**Take on the Seven Waterfalls hike** if you want something more demanding. It's a full-day trek through one of the wettest parts of the region, passing several waterfalls along the way. Good footwear and a reasonable fitness level are a must.
+## Can you visit Jardín in one day from Medellín?
 
-**Ride the cable car.** A small cable car climbs out of town to a nearby viewpoint — a low-effort way to see Jardín from above.
+Yes, if you keep the plan focused. With a roughly three-hour drive each way, a substantial part of the day is spent on the road. An eight-hour town trip leaves limited time for walking the square, a coffee stop and the guided visit. Choose one longer activity instead of trying to combine a farm, Cueva del Esplendor and the Seven Waterfalls hike. Ask for an adjusted itinerary and return time if adding an excursion.
 
-**Just sit in the square.** Genuinely one of the better people-watching spots in Antioquia, especially in the late afternoon when farmers and townspeople gather for coffee.
+If you have two days, stay overnight: enjoy the town on the first day and reserve the next morning or a full day for your chosen countryside activity before arranging the return journey.
 
-## Planning your visit
+## How much does a private Jardín tour cost?
 
-Jardín works well as a long day trip from Medellín, though travelers who want to slow down sometimes stay a night to catch the town in the early morning before day-trippers arrive. If you're short on time, a single day is enough to see the square, do the Cueva del Esplendor hike, and fit in a coffee farm visit.
+The [Road Map Col Jardín tour](/tours/jardin) is listed at **US$80 per person** for eight hours, including private round-trip transport, a guided tour and traditional snacks. The current catalogue lists these optional activities separately:
 
-The drive down is scenic in its own right, winding through mountain roads and smaller towns — one more reason private transportation is worth it over public buses if your schedule is tight.
+- Coffee farm tour: US$25 extra.
+- Cueva del Esplendor: US$25 extra.
+- Seven Waterfalls hike: US$25 extra.
 
-## Planning tips
+The activity prices do not mean all three fit into an eight-hour trip. Confirm availability, the total itinerary duration, pickup and return, meals and the final price before booking.
 
-- Bring a light rain layer — Jardín's microclimate can shift quickly, even on a mostly sunny day.
-- Wear real hiking shoes if you're doing Cueva del Esplendor or the Seven Waterfalls hike; the trails get muddy.
-- If coffee is the main draw for you, ask specifically for a working farm rather than a purely touristic tasting room — the two experiences are quite different.
+## What to bring
 
-Our [Jardín day trip](/tours/jardin) covers round-trip transport from Medellín along with a local guide, with the coffee tour, Cueva del Esplendor, and the Seven Waterfalls hike all available as add-on activities depending on how active you want the day to be.
+- Comfortable walking shoes with traction; hiking shoes for waterfall trails.
+- A light rain layer and water.
+- A daypack, and enough time for breaks and changing weather.
+
+If you'd rather make the most of a shorter day out of Medellín, compare Jardín with [other day trips by travel time, activities and price](/blog/best-day-trips-from-medellin). For a longer stay, see our [3-, 5- and 7-day Medellín itineraries](/blog/medellin-itinerary-3-5-7-days).
+
+Ready to visit? [Check the Jardín tour and request availability](/tours/jardin).
